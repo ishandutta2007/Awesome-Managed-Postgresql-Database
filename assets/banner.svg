@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#336791"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGrad)" rx="16"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Animated Background Elements (kept behind text) -->
+  <g opacity="0.35">
+    <!-- Animated Data Flow Lines -->
+    <path d="M 50 250 Q 300 180 600 240 T 1150 210" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50 60 Q 350 110 650 50 T 1150 80" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="4s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Floating Database Nodes -->
+    <circle cx="140" cy="90" r="18" fill="#336791" filter="url(#glow)">
+      <animate attributeName="cy" values="90;75;90" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="210" r="22" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cy" values="210;225;210" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="80" r="12" fill="#818cf8">
+      <animate attributeName="r" values="12;16;12" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="220" r="14" fill="#38bdf8">
+      <animate attributeName="r" values="14;10;14" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (never obscured by animations) -->
+  <g>
+    <rect x="180" y="75" width="840" height="150" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="url(#accentGrad)" stroke-width="1.5"/>
+    <text x="600" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Managed PostgreSQL Database
+    </text>
+    <text x="600" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">
+      Curated List of SaaS Platforms, Serverless Postgres &amp; Open-Source Operators
+    </text>
+    <rect x="440" y="198" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
