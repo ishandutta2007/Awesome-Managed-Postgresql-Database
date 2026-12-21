@@ -68,34 +68,34 @@ The global Database-as-a-Service (DBaaS) and managed PostgreSQL market is estima
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   **Time-series & analytics extension for PostgreSQL**—adds automatic partitioning (hypertables), columnar compression, and continuous aggregates directly inside Postgres. **Best for**: time-series, IoT, and real-time analytics workloads on self-managed Postgres.
 
-- **[Neon](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   **Serverless PostgreSQL engine with separated storage and compute**—enables instant database branching, scale-to-zero, and bottomless cloud-native storage. **Best for**: teams building or self-hosting serverless Postgres with copy-on-write branching.
 
-- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   **The open-source relational database** beneath every managed service listed here—ACID-compliant, extensible, with `pgvector`, `PostGIS`, and `TimescaleDB` extensions. **Best for**: teams wanting full control over their Postgres deployment—accepting operational ownership of backups, replication, patching, and monitoring.
 
-- **[Citus](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   **Distributed PostgreSQL extension**—shards tables and parallelizes SQL queries across a cluster of Postgres nodes. **Best for**: multi-tenant SaaS and high-throughput analytical workloads that outgrow a single Postgres node.
 
-- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   **Kubernetes operator for PostgreSQL**—automates failover, backups, scaling, and rolling updates on Kubernetes. **Best for**: Kubernetes-native teams wanting managed-like Postgres operations without a managed service.
 
-- **[Patroni](https://github.com/zalando/patroni)** [![GitHub stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
+- **[Patroni](https://github.com/zalando/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
   **Template for PostgreSQL high availability**—uses ZooKeeper, etcd, or Consul for automated failover and leader election. **Best for**: teams building custom HA Postgres clusters on VMs or bare metal.
 
-- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   **Kubernetes operator powered by Patroni**—creates and manages production PostgreSQL clusters declaratively on Kubernetes. **Best for**: teams running large fleets of Postgres clusters on Kubernetes.
 
-- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   **Reliable PostgreSQL backup and restore**—parallel, compressed, encrypted backups with Point-In-Time Recovery (PITR). **Best for**: self-managed Postgres needing enterprise-grade backup tooling.
 
-- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   **Lightweight connection pooler**—essential for serverless and high-concurrency Postgres deployments. **Best for**: teams needing connection pooling without a managed service.
 
-- **[Crunchy PostgreSQL Operator (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy PostgreSQL Operator (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   **Kubernetes operator for production Postgres**—high availability, disaster recovery, and scaling on Kubernetes. **Best for**: teams wanting Crunchy Data's operational expertise in a self-managed Kubernetes deployment.
 
 
